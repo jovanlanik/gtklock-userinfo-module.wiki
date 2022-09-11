@@ -7,7 +7,7 @@ Load module by running `$ gtklock -m /path/to/userinfo-module.so` or adding `mod
 If you installed both gtklock and the module using your package manager your can use `$ gtklock -m userinfo-module` and it will load from the system directory. gtklock should show your username above the clock. Proceed to [setup](#User-info-setup).
 # Config
 gtklock-userinfo-module has a few config options available in ~/.config/gtklock/config.ini:
-```
+```ini
 [userinfo]
 round-image=true
 vertical-layout=true
