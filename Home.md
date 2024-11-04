@@ -10,7 +10,7 @@ gtklock-userinfo-module has a few config options available in ~/.config/gtklock/
 ```ini
 [userinfo]
 round-image=true
-vertical-layout=true
+horizontal-layout=false
 under-clock=false
 ```
 # User info setup
